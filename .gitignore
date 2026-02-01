@@ -1,0 +1,8 @@
+.env
+.DS_Store
+__pycache__/
+*.pyc
+tesla_motors_data.db
+tesla_vectors/
+
+/myenv
